@@ -1,0 +1,6 @@
+{
+  "name": "WorkBridge",
+  "description": "A clean, voice-first smart employment platform designed for illiterate people to search and apply for jobs without a resume.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
